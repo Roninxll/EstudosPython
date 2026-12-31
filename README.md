@@ -1,2 +1,2 @@
 # EstudosPython
-Espaço reservados para exercícios com Python
+Espaço reservado para exercícios com Python
